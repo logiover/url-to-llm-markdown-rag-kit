@@ -1,0 +1,10 @@
+{
+  "name": "url-to-llm-markdown-rag-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Convert any web page into boilerplate-free, token-optimized Markdown for LangChain, LlamaIndex, Claude, and GPT pipelines.",
+  "scripts": {
+    "start": "node --env-file=.env --experimental-strip-types index.ts"
+  },
+  "license": "MIT"
+}
